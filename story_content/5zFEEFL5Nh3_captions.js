@@ -1,0 +1,1 @@
+window.globalLoadJsAsset('story_content/5zFEEFL5Nh3_captions.js', {"captions":[{"langCode":"en-US","data":"WEBVTT%0D%0A%0D%0ANOTE%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%203.103.35301.0%0D%0A%0D%0A00:00:00.150%20--%3E%2000:00:02.482%0D%0AYou%20can%20now%20see%20the%20time%20zone%20has%20been%20changed.%0D%0A%0D%0A"}]})
